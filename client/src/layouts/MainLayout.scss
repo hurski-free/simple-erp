@@ -1,0 +1,30 @@
+.main-layout {
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  font-size: 1.25rem;
+  
+  &__link {
+    padding: 0.25rem 0.5rem;
+    text-decoration: none;
+    color: black;
+    transition: background 0.5s ease-in-out;
+
+    &:hover {
+      background-color: rgb(186, 194, 255);
+    }
+
+    &--active {
+      padding: inherit;
+      color: white;
+      text-decoration: none;
+      background-color: rgb(53, 66, 183);
+    }
+  }
+}
