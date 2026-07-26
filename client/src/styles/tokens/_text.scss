@@ -1,0 +1,52 @@
+$text-xs: (
+  'xs': 6px,
+  'sm': 6px,
+  'md': 8px,
+  'lg': 8px,
+  'xl': 10px,
+  // '2xl': 12px
+);
+
+$text-sm: (
+  'xs': 8px,
+  'sm': 8px,
+  'md': 10px,
+  'lg': 10px,
+  'xl': 12px,
+  // '2xl': 14px
+);
+
+$text-md: (
+  'xs': 8px,
+  'sm': 10px,
+  'md': 12px,
+  'lg': 12px,
+  'xl': 14px,
+  // '2xl': 16px
+);
+
+$text-lg: (
+  'xs': 12px,
+  'sm': 12px,
+  'md': 14px,
+  'lg': 14px,
+  'xl': 16px,
+  // '2xl': 18px
+);
+
+$text-xl: (
+  'xs': 14px,
+  'sm': 14px,
+  'md': 16px,
+  'lg': 18px,
+  'xl': 18px,
+  // '2xl': 20px
+);
+
+$text-sizes: (
+  'xs': $text-xs,
+  'sm': $text-sm,
+  'md': $text-md,
+  'lg': $text-lg,
+  'xl': $text-xl,
+);

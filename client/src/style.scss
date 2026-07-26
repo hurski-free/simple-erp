@@ -1,0 +1,13 @@
+:root {
+  --primary: #007AFF;
+
+  --bg: #FFFFFF;
+  --text-color: #000000;
+
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+}

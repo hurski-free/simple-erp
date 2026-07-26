@@ -1,0 +1,16 @@
+@use "sass:map";
+@use "@/styles/tokens/_color" as *;
+
+@each $name, $value in $colors {
+  .bg-#{$name} {
+    background-color: #{$value};
+  }
+
+  .text-#{$name} {
+    color: #{$value};
+  }
+
+  .border-#{$name} {
+    border-color: #{$value};
+  }
+}
